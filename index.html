@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Journées de Formation Médicale Continue – DSP Mascara</title>
+<style>
+:root{--bg:#f3f6fb;--surface:#fff;--text:#0f1b3d;--muted:#64708a;--line:#e1e7f0;--navy:#0b2a5b;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1424;--surface:#16203a;--text:#eef2fb;--muted:#9aa8c4;--line:#26335a}}
+:root[data-theme="dark"]{--bg:#0d1424;--surface:#16203a;--text:#eef2fb;--muted:#9aa8c4;--line:#26335a}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Arabic",Tahoma,sans-serif}
+.wrap{max-width:780px;margin:0 auto;padding:0 16px}
+.hero{background:linear-gradient(135deg,#0b2a5b,#0f5a8f 70%,#13a0a8);color:#fff;padding:36px 0 44px;text-align:center}
+.top{font-size:11px;letter-spacing:.05em;opacity:.85;text-transform:uppercase}
+.kick{margin-top:18px;font-size:12px;letter-spacing:.3em;color:#8be3f0;font-weight:600}
+.hero h1{font-size:clamp(26px,6.5vw,42px);line-height:1.1;margin:8px 0 14px}
+.hero h1 span{color:#8be3f0}
+.pill{display:inline-block;font-size:12px;border:1px solid rgba(255,255,255,.4);border-radius:99px;padding:5px 16px}
+.welcome{background:var(--surface);border-radius:16px;margin:-26px 0 0;padding:20px;text-align:center;box-shadow:0 6px 24px rgba(11,42,91,.15);position:relative}
+.welcome h2{margin:0 0 6px;font-size:clamp(22px,5.5vw,30px)}
+.welcome .ar{color:var(--muted);margin:0 0 12px}
+.meta{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;font-size:14px;color:var(--muted)}
+h3.pt{margin:30px 0 12px;font-size:18px}
+.band{display:flex;align-items:center;gap:10px;color:#fff;border-radius:12px;padding:10px 14px;margin:16px 0 8px;font-weight:700}
+.band small{background:rgba(255,255,255,.25);border-radius:99px;padding:2px 10px;font-size:10px;letter-spacing:.06em}
+.row{display:grid;grid-template-columns:104px 1fr;gap:12px;background:var(--surface);border-radius:10px;border-left:3px solid var(--c);padding:10px 12px;margin-bottom:6px}
+.row .t{font-weight:700;font-size:13px;color:var(--c);font-variant-numeric:tabular-nums}
+.row b{display:block;font-size:14px}
+.row span{font-size:12.5px;color:var(--muted)}
+.row.deb{background:transparent;border:1px dashed var(--c)}
+.row.deb b{color:var(--c);letter-spacing:.08em;font-size:12px}
+.close{background:var(--navy);color:#fff;text-align:center;border-radius:14px;padding:16px;margin:24px 0}
+.close b{display:block;letter-spacing:.1em;font-size:14px}.close span{color:#8be3f0;font-weight:600}
+footer{text-align:center;font-size:12px;color:var(--muted);padding:8px 0 40px}
+a{color:#2b7fd1}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px}
+textarea{width:100%;min-height:140px;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit}
+button{margin-top:12px;padding:10px 18px;border:0;border-radius:10px;background:#0f5a8f;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+button.alt{background:transparent;color:#2b7fd1;border:1px solid #2b7fd1;margin-left:8px}
+.hidden{display:none}
+input{width:100%;padding:11px;margin:6px 0;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit}
+.login{max-width:380px;margin:60px auto}
+#msg{color:#e11d48;font-size:13px;min-height:18px;margin:8px 0 0}
+.badges{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:22px;margin:24px 0;justify-items:center}
+.bw{display:flex;flex-direction:column;align-items:center;gap:8px;animation:pop .5s both}
+.cell{width:360px;height:480px}
+/* Badge = insert 90x120 mm (3:4). Designed at 360x480 px; print scales it to exactly 90x120 mm */
+.bd{width:360px;height:480px;background:#fff;color:#12365f;border-radius:18px;overflow:hidden;text-align:center;border:1px solid #cfd9e6;box-shadow:0 4px 14px rgba(0,0,0,.14);direction:rtl;display:flex;flex-direction:column}
+.bd.exp{border-radius:0;box-shadow:none;border:0}
+.bd .h{background:#1d5b87;color:#fff;font-size:11.5px;padding:8px 6px}
+.bd .o{font-size:17px;font-weight:800;margin:8px 8px 4px}
+.bd hr{width:46%;border:0;border-top:2px solid #1d5b87;margin:0 auto 4px}
+.bd .g{color:#b8923a;font-weight:700;font-size:15px;line-height:1.3}
+.bd .d{font-weight:700;font-size:14px;margin-bottom:5px}
+.bd .bx{background:#1d5b87;border-radius:12px;margin:0 12px;padding:6px 8px;color:#fff}
+.bd .a{font-size:17px;font-weight:700;line-height:1.3}
+.bd .e{color:#f0cf7a;font-weight:700;font-size:14px;direction:ltr;line-height:1.3}
+.bd .s{font-size:10.5px;border-top:1px solid rgba(255,255,255,.4);margin-top:4px;padding-top:4px}
+.bd .p{background:#1b9a45;color:#000;font:700 26px/1.25 Arial,sans-serif;margin:7px 12px 0;direction:ltr;letter-spacing:.02em}
+.bd .nm{font-size:17px;font-weight:800;line-height:1.2;height:28px;margin:5px 12px 0;color:#0f1b3d;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.bd .q{background:#b9d6f0;border:2px solid #1d5b87;border-radius:12px;margin:0 auto 4px;width:124px;overflow:hidden}
+.bd .qh{background:#1d5b87;color:#fff;font-size:10.5px;padding:3px;line-height:1.25}
+.bd .qh i{font-style:normal;display:block;font-size:8.5px;direction:ltr}
+.bd .qb{background:#fff;margin:5px;padding:4px;border-radius:5px}
+.bd .qb svg{width:100%;height:auto;display:block}
+.bd .ch{display:flex;gap:8px;margin:2px 12px 6px;font-size:11px;height:34px}
+.bd .ch div{flex:1;background:#b9d6f0;border-radius:7px;padding:3px;line-height:1.25}
+.bd .ch b{display:block;font-size:12.5px}
+.bd .f{background:#1d5b87;color:#fff;font-size:10px;padding:6px;direction:ltr;margin-top:auto}
+button:disabled{opacity:.6;cursor:wait}
+.act button{margin:0;padding:7px 14px;font-size:13px}
+/* animations */
+.hero{position:relative;overflow:hidden;background:linear-gradient(135deg,#0b2a5b,#0f5a8f,#13a0a8,#0b2a5b);background-size:300% 300%;animation:flow 14s ease infinite}
+.hero .wrap{position:relative;z-index:1}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.07);animation:float 9s ease-in-out infinite}
+.hero::before{width:260px;height:260px;left:-80px;top:-70px}
+.hero::after{width:180px;height:180px;right:-40px;bottom:-60px;animation-delay:-4s}
+.hero h1,.hero .top,.hero .kick,.hero .pill{animation:up .9s both}
+.hero .kick{animation-delay:.15s}.hero h1{animation-delay:.3s}.hero .pill{animation-delay:.5s}
+.welcome{animation:up .9s .6s both}
+.rv{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}
+.rv.in{opacity:1;transform:none}
+.band.rv{transform:translateX(-24px)}.band.rv.in{transform:none}
+#splash{position:fixed;inset:0;z-index:50;background:linear-gradient(135deg,#0b2a5b,#0f5a8f 60%,#13a0a8);color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;overflow:hidden;animation:fade .5s both}
+#splash i{position:absolute;bottom:-20px;width:10px;height:10px;border-radius:50%;background:rgba(139,227,240,.5);animation:rise linear infinite}
+.spb{position:relative;max-width:520px}
+.chk{width:84px;height:84px;margin:0 auto 18px;border-radius:50%;background:#1b9a45;font-size:44px;line-height:84px;animation:pop .7s .1s both}
+.s1{margin:0;letter-spacing:.3em;text-transform:uppercase;color:#8be3f0;font-weight:600;animation:up .8s .4s both}
+#sname{font-size:clamp(28px,8vw,46px);margin:8px 0;line-height:1.15;animation:up .8s .6s both}
+.s2{font-size:20px;margin:0 0 6px;animation:up .8s .8s both}
+.s3{font-size:13px;opacity:.85;margin:0 0 24px;animation:up .8s 1s both}
+#go{animation:up .8s 1.2s both;background:#fff;color:#0b2a5b}
+@keyframes flow{50%{background-position:100% 100%}}
+@keyframes float{50%{transform:translate(18px,22px) scale(1.08)}}
+@keyframes up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:scale(.8)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}}
+@keyframes rise{to{transform:translateY(-110vh)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+@page{size:A4;margin:8mm}
+@media print{body{background:#fff}.noprint{display:none!important}.badges{grid-template-columns:repeat(2,90mm);gap:0;justify-content:center;margin:0}.bw{break-inside:avoid;animation:none}.cell{width:90mm;height:120mm;overflow:hidden;outline:.2mm dashed #999}.bd{transform:scale(.9449);transform-origin:0 0;box-shadow:none;border-radius:0;border:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<div id="splash" class="hidden"><div class="spb"><div class="chk">✓</div><p class="s1">Bienvenue</p><h2 id="sname" dir="auto"></h2><p class="s2">أهلاً وسهلاً بكم</p><p class="s3">Journées de Formation Médicale Continue · 10-12-2026 · Mascara</p><button id="go">Voir le programme</button></div></div>
+<div id="landing">
+  <header class="hero"><div class="wrap">
+    <div class="top">République Algérienne Démocratique et Populaire · Ministère de la Santé · Wilaya de Mascara</div>
+    <div class="kick">PROGRAMME SCIENTIFIQUE</div>
+    <h1>Journées de Formation<br><span>Médicale Continue</span></h1>
+    <span class="pill">Sous le Haut Patronage de Mr le Wali de la wilaya de Mascara</span>
+  </div></header>
+  <div class="wrap">
+    <section class="welcome">
+      <h2 id="hello">Bienvenue !</h2>
+      <p class="ar">أهلاً وسهلاً بكم في اليوم الدراسي التكويني الطبي حول الاستعجالات الطبية الجراحية</p>
+      <div class="meta"><span>📅 10-12-2026</span><span>📍 Palais des Congrès · قصر المؤتمرات</span><span>🕗 Accueil dès 08h00</span></div>
+    </section>
+    <h3 class="pt">Programme de la journée</h3>
+    <div id="program"></div>
+    <div class="close"><b>CLÔTURE DE LA JOURNÉE</b><span>Déjeuner d’honneur</span></div>
+    <footer>Wilaya de Mascara · DSP — Décembre 2026 · E-mail : dspmascara@gmail.com<br><a href="#organizers">Espace organisateurs</a></footer>
+  </div>
+</div>
+
+<div id="organizers" class="hidden"><div class="wrap">
+  <div id="lg" class="card login"><h2 style="margin-top:0">Espace organisateurs</h2>
+    <input id="u" placeholder="Identifiant" autocomplete="username"><input id="pw" type="password" placeholder="Mot de passe" autocomplete="current-password">
+    <button id="lgb">Se connecter</button><p id="msg"></p><a href="#">← Retour au programme</a></div>
+  <div id="pn" class="hidden">
+    <div class="noprint" style="padding:32px 0 0">
+      <h2>Générateur de badges</h2>
+      <p style="color:var(--muted)">Un participant par ligne. Format des badges : insert 90 × 120 mm (porte-badge B3 vertical). Chaque QR code ouvre cette page avec le nom du participant.</p>
+      <div class="card"><textarea id="names" dir="auto" placeholder="Amina Benali&#10;Karim Haddad&#10;محمد بن علي"></textarea>
+      <button id="gen">Générer les badges</button><button class="alt" id="pdf">Télécharger PDF (90×120 mm)</button><button class="alt" id="print">Imprimer A4</button><button class="alt" id="out">Déconnexion</button>
+      <a href="#" style="margin-left:14px">Retour</a></div>
+    </div>
+    <div class="badges" id="badges"></div>
+  </div>
+</div></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script>
+var P=[
+ {n:"Ouverture",c:"#64748b",i:[
+  ["08h00 – 08h30","Accueil et inscription des participants"],
+  ["08h30 – 09h00","Allocution d’ouverture","Dr. TAZI K. (DSP Mascara) · Monsieur le Wali de la Wilaya de Mascara · Session officielle"],
+  ["09h00 – 09h10","Préambule du comité d’organisation sur la thématique","Dr Moumene B. · Mr. Meliani M."]]},
+ {n:"1ÈRE SÉANCE",s:"Chirurgie · Ophtalmologie · Gynécologie",c:"#e11d48",i:[
+  ["09h10 – 09h25","Démarche diagnostique et thérapeutique devant une urgence chirurgicale","Dr Boucif Djilali — Chirurgien libéral (Clinique Boucif)"],
+  ["09h25 – 09h40","Les urgences ophtalmologiques","Dr Beleboukh Khadidja — EPH Dali Aek Ghriss"],
+  ["09h40 – 09h55","Les hémorragies génitales","Dr Mokedem — Gynécologue privé"],
+  ["09h55 – 10h10","DÉBAT",0]]},
+ {n:"2ÈME SÉANCE",s:"Cardiologie · Neurologie · Radiologie",c:"#0ea5e9",i:[
+  ["10h10 – 10h25","Les urgences hypertensives","Dr Marouf — EPH Issad Khaled"],
+  ["10h25 – 10h40","STEMI / Non STEMI : que faire aux urgences ?","Pr Kerrouche M. — EHU Oran"],
+  ["10h40 – 10h55","Syndrome de vasoconstriction cérébrale réversible","Dr Boudjellel M. — Neurologue, CHU SBA"],
+  ["10h55 – 11h10","AVC ischémique : conduite pratique","Pr Bouchtarra S. — EHU Oran"],
+  ["11h10 – 11h25","Diagnostic scanographique (TDM) d’un AVC ischémique","Dr Larabi B. — Radiologue libéral"],
+  ["11h40 – 12h00","AVC ischémique aigu : technique de reconnaissance artérielle en neuroradiologie interventionnelle","Dr Meliani — Radiologue libéral, Clinique Meliani"],
+  ["","DÉBAT · PAUSE CAFÉ",0]]},
+ {n:"3ÈME SÉANCE",s:"Réanimation · Gastrologie · Psychiatrie",c:"#10b981",i:[
+  ["12h00 – 12h20","Hypoglycémie / Coma acido-cétosique / Réanimation post-AVC","Pr Benbernou S. — Service de réanimation, CHU Mostaganem"],
+  ["12h20 – 12h40","Hémorragie digestive","Dr Brahmi Anis — Gastrologue, EPH Meslem Tayeb"],
+  ["12h40 – 13h00","Les urgences psychiatriques","Dr Mokhtari Zineb — Psychiatre libérale"],
+  ["13h00 – 13h30","DÉBAT & LECTURE DES RECOMMANDATIONS","Tous les participants"]]}
+];
+var $=function(i){return document.getElementById(i)},shown="";
+var pe=document.getElementById('program'),h='';
+P.forEach(function(g){
+  if(g.s)h+='<div class="rv band" style="background:'+g.c+'"><small>'+g.n+'</small>'+g.s+'</div>';
+  g.i.forEach(function(r){
+    var deb=/^DÉBAT/.test(r[1]);
+    h+='<div class="rv row'+(deb?' deb':'')+'" style="--c:'+g.c+'"><div class="t">'+r[0]+'</div><div><b>'+r[1]+'</b>'+(r[2]?'<span>'+r[2]+'</span>':'')+'</div></div>';
+  });
+});
+pe.innerHTML=h;
+
+function esc(t){return t.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function enc(n){
+  if(/^[A-Za-z0-9 \-]+$/.test(n))return n.toLowerCase().trim().replace(/\s+/g,'-');
+  var b=new TextEncoder().encode(n),s='xx-';
+  b.forEach(function(x){s+=('0'+x.toString(16)).slice(-2)});return s;
+}
+function dec(s){
+  if(/^xx-([0-9a-f]{2})+$/.test(s)){
+    var a=s.slice(3).match(/../g).map(function(x){return parseInt(x,16)});
+    try{return new TextDecoder().decode(new Uint8Array(a))}catch(e){}
+  }
+  return s.split('-').filter(Boolean).map(function(w){return w.charAt(0).toUpperCase()+w.slice(1)}).join(' ');
+}
+function route(){
+  var k=location.hash.replace('#',''),org=k==='organizers';
+  $('landing').classList.toggle('hidden',org);$('organizers').classList.toggle('hidden',!org);
+  if(org){gate();return}
+  var n=k?dec(k):'';
+  $('hello').innerHTML=n?'Bienvenue, <span dir="auto">'+esc(n)+'</span> 👋':'Bienvenue ! 👋';
+  if(n&&shown!==k){shown=k;$('sname').textContent=n;$('splash').classList.remove('hidden')}
+}
+addEventListener('hashchange',route);route();
+$('go').onclick=function(){$('splash').classList.add('hidden')};
+
+/* scroll reveal */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+
+/* admin auth (Netlify Function) */
+function api(b){return fetch('/.netlify/functions/auth',{method:'POST',body:JSON.stringify(b)}).then(function(r){return r.json().then(function(j){return{ok:r.ok,j:j}})})}
+function setAuth(on){$('lg').classList.toggle('hidden',on);$('pn').classList.toggle('hidden',!on)}
+function tok(){try{return sessionStorage.getItem('adm')}catch(e){return null}}
+function gate(){setAuth(false);var t=tok();if(!t)return;api({action:'verify',token:t}).then(function(r){setAuth(!!(r.ok&&r.j.ok))}).catch(function(){})}
+function login(){
+  $('msg').textContent='…';
+  api({action:'login',user:$('u').value,password:$('pw').value}).then(function(r){
+    if(r.ok&&r.j.token){try{sessionStorage.setItem('adm',r.j.token)}catch(e){}$('pw').value='';$('msg').textContent='';setAuth(true)}
+    else $('msg').textContent='Identifiants incorrects.';
+  }).catch(function(){$('msg').textContent='Service d’authentification indisponible.'});
+}
+$('lgb').onclick=login;$('pw').onkeydown=function(e){if(e.key==='Enter')login()};
+$('out').onclick=function(){try{sessionStorage.removeItem('adm')}catch(e){}$('badges').innerHTML='';setAuth(false)};
+
+/* badges: PNG / PDF export at 90x120 mm */
+function snap(el){el.classList.add('exp');
+  return html2canvas(el,{scale:3,backgroundColor:'#ffffff',useCORS:true}).then(function(c){el.classList.remove('exp');return c},function(e){el.classList.remove('exp');throw e})}
+function save(url,f){var a=document.createElement('a');a.href=url;a.download=f;document.body.appendChild(a);a.click();a.remove()}
+function mk(name){
+  var q=qrcode(0,'M');q.addData(location.href.split('#')[0]+'#'+enc(name));q.make();
+  var w=document.createElement('div');w.className='bw';
+  w.innerHTML='<div class="cell"><div class="bd">'
+  +'<div class="h">الجمهورية الجزائرية الديمقراطية الشعبية - وزارة الصحة</div>'
+  +'<div class="o">مديرية الصحة والسكان لولاية معسكر</div><hr><div class="g">تنظم</div><div class="d">يوم دراسي تكويني طبي حول</div>'
+  +'<div class="bx"><div class="a">الاستعجالات الطبية الجراحية</div><div class="e">Medico-Surgical Emergencies</div><div class="s">تحديات - تنظيم والارتقاء بجودة الخدمات</div></div>'
+  +'<div class="p">PARTICIPANT</div><div class="nm" dir="auto">'+esc(name)+'</div>'
+  +'<div class="q"><div class="qh">برنامج الحدث<i>PROGRAMME DE L’ÉVÉNEMENT</i></div><div class="qb">'+q.createSvgTag({cellSize:4,margin:0,scalable:true})+'</div></div>'
+  +'<div class="ch"><div>الموقع<b>قصر المؤتمرات</b></div><div>اليوم<b dir="ltr">10-12-2026</b></div></div>'
+  +'<div class="f">E-mail : dspmascara@gmail.com | Facebook : DSP mascara</div></div></div>'
+  +'<div class="act noprint"><button>Télécharger PNG</button></div>';
+  w.querySelector('button').onclick=function(){snap(w.querySelector('.bd')).then(function(c){save(c.toDataURL('image/png'),'badge-'+name.replace(/[^\w\u0600-\u06FF]+/g,'_')+'.png')})};
+  return w;
+}
+$('gen').onclick=function(){
+  var L=$('names').value.split('\n').map(function(x){return x.trim()}).filter(Boolean),box=$('badges');box.innerHTML='';
+  L.forEach(function(n,i){var w=mk(n);w.style.animationDelay=i*70+'ms';box.appendChild(w)});
+};
+$('pdf').onclick=async function(){
+  var it=document.querySelectorAll('.bd');if(!it.length)return;
+  var b=this,t=b.textContent;b.disabled=true;
+  try{
+    var d=new window.jspdf.jsPDF({unit:'mm',format:[90,120],orientation:'portrait'});
+    for(var i=0;i<it.length;i++){
+      b.textContent='PDF '+(i+1)+'/'+it.length+'…';
+      var c=await snap(it[i]);if(i)d.addPage([90,120],'portrait');
+      d.addImage(c.toDataURL('image/jpeg',.95),'JPEG',0,0,90,120);
+    }
+    d.save('badges-90x120mm.pdf');
+  }catch(e){alert('Erreur lors de la génération du PDF')}
+  b.disabled=false;b.textContent=t;
+};
+$('print').onclick=function(){print()};
+</script>
+</body>
+</html>
