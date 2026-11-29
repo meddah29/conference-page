@@ -50,26 +50,27 @@ input{width:100%;padding:11px;margin:6px 0;border-radius:10px;border:1px solid v
 /* Badge = insert 90x120 mm (3:4). Designed at 360x480 px; print scales it to exactly 90x120 mm */
 .bd{width:360px;height:480px;background:#fff;color:#12365f;border-radius:18px;overflow:hidden;text-align:center;border:1px solid #cfd9e6;box-shadow:0 4px 14px rgba(0,0,0,.14);direction:rtl;display:flex;flex-direction:column}
 .bd.exp{border-radius:0;box-shadow:none;border:0}
-.bd .h{background:#1d5b87;color:#fff;font-size:11.5px;padding:8px 6px}
-.bd .o{font-size:17px;font-weight:800;margin:8px 8px 4px}
-.bd hr{width:46%;border:0;border-top:2px solid #1d5b87;margin:0 auto 4px}
-.bd .g{color:#b8923a;font-weight:700;font-size:15px;line-height:1.3}
-.bd .d{font-weight:700;font-size:14px;margin-bottom:5px}
-.bd .bx{background:#1d5b87;border-radius:12px;margin:0 12px;padding:6px 8px;color:#fff}
-.bd .a{font-size:17px;font-weight:700;line-height:1.3}
-.bd .e{color:#f0cf7a;font-weight:700;font-size:14px;direction:ltr;line-height:1.3}
-.bd .s{font-size:10.5px;border-top:1px solid rgba(255,255,255,.4);margin-top:4px;padding-top:4px}
-.bd .p{background:#1b9a45;color:#000;font:700 26px/1.25 Arial,sans-serif;margin:7px 12px 0;direction:ltr;letter-spacing:.02em}
-.bd .nm{font-size:17px;font-weight:800;line-height:1.2;height:28px;margin:5px 12px 0;color:#0f1b3d;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
-.bd .q{background:#b9d6f0;border:2px solid #1d5b87;border-radius:12px;margin:0 auto 4px;width:124px;overflow:hidden}
-.bd .qh{background:#1d5b87;color:#fff;font-size:10.5px;padding:3px;line-height:1.25}
-.bd .qh i{font-style:normal;display:block;font-size:8.5px;direction:ltr}
-.bd .qb{background:#fff;margin:5px;padding:4px;border-radius:5px}
+.bd>*{flex-shrink:0}
+.bd .h{background:#1d5b87;color:#fff;font-size:11.5px;height:30px;line-height:30px}
+.bd .o{font-size:17px;font-weight:800;height:28px;line-height:28px;margin:3px 8px 0;white-space:nowrap}
+.bd hr{width:46%;border:0;border-top:2px solid #1d5b87;margin:0 auto 3px}
+.bd .g{color:#b8923a;font-weight:700;font-size:15px;height:18px;line-height:18px}
+.bd .d{font-weight:700;font-size:14px;height:20px;line-height:20px;margin-bottom:5px}
+.bd .bx{background:#1d5b87;border-radius:12px;margin:0 12px;padding:5px 8px;color:#fff;height:76px}
+.bd .a{font-size:17px;font-weight:700;line-height:24px}
+.bd .e{color:#f0cf7a;font-weight:700;font-size:14px;direction:ltr;line-height:19px}
+.bd .s{font-size:10.5px;border-top:1px solid rgba(255,255,255,.4);margin-top:3px;padding-top:3px;line-height:16px}
+.bd .p{background:#1b9a45;color:#000;font:700 26px/36px Arial,sans-serif;height:36px;margin:4px 12px 0;direction:ltr;letter-spacing:.02em}
+.bd .nm{font-size:17px;font-weight:800;line-height:26px;height:26px;margin:3px 12px 0;color:#0f1b3d;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.bd .q{background:#b9d6f0;border:2px solid #1d5b87;border-radius:12px;margin:1px auto 0;width:128px;overflow:hidden}
+.bd .qh{background:#1d5b87;color:#fff;font-size:10.5px;padding:3px;line-height:14px}
+.bd .qh i{font-style:normal;display:block;font-size:7.5px;direction:ltr;line-height:11px;white-space:nowrap}
+.bd .qb{background:#fff;margin:5px;padding:4px;border-radius:5px;line-height:0}
 .bd .qb svg{width:100%;height:auto;display:block}
-.bd .ch{display:flex;gap:8px;margin:2px 12px 6px;font-size:11px;height:34px}
-.bd .ch div{flex:1;background:#b9d6f0;border-radius:7px;padding:3px;line-height:1.25}
-.bd .ch b{display:block;font-size:12.5px}
-.bd .f{background:#1d5b87;color:#fff;font-size:10px;padding:6px;direction:ltr;margin-top:auto}
+.bd .ch{display:flex;gap:8px;margin:4px 12px 0;font-size:11px;height:34px}
+.bd .ch div{flex:1;background:#b9d6f0;border-radius:7px;padding:3px;line-height:14px}
+.bd .ch b{display:block;font-size:12.5px;line-height:16px}
+.bd .f{background:#1d5b87;color:#fff;font-size:10px;height:24px;line-height:24px;direction:ltr;margin-top:auto}
 button:disabled{opacity:.6;cursor:wait}
 .act button{margin:0;padding:7px 14px;font-size:13px}
 /* animations */
@@ -183,7 +184,7 @@ pe.innerHTML=h;
 
 function esc(t){return t.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function enc(n){
-  if(/^[A-Za-z0-9 \-]+$/.test(n))return n.toLowerCase().trim().replace(/\s+/g,'-');
+  if(/^[A-Za-z0-9 \-]+$/.test(n))return n.trim().replace(/\s+/g,'-');
   var b=new TextEncoder().encode(n),s='xx-';
   b.forEach(function(x){s+=('0'+x.toString(16)).slice(-2)});return s;
 }
