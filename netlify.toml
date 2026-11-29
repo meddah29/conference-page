@@ -1,5 +1,8 @@
 [build]
   publish = "."
 
+[build.environment]
+  SECRETS_SCAN_OMIT_KEYS = "ADMIN_USER,ADMIN_PASSWORD,TOKEN_SECRET"
+
 [functions]
   directory = "netlify/functions"
